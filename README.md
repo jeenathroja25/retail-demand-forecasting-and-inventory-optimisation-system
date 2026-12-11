@@ -209,8 +209,7 @@ Key areas:
 - Demand-related observations.
 - Inventory-related findings.
 - Sales and revenue insights.
-- Pricing and promotion observations.
-- Proposed business recommendations.
+- Pricing and promotion observation
 
 ---
 
